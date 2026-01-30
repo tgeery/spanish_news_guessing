@@ -1,0 +1,18 @@
+{
+  "name": "translation-game-backend",
+  "version": "1.0.0",
+  "description": "Backend server for translation game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "package.json": "^2.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
